@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/plugins/servizi_sinfi" >
+        <file>icone/logo_pdnd.png</file>
+        <file>icone/logo_sinfi.png</file>
+        <file>icone/settings.png</file>
+        <file>icone/logout.png</file>
+        <file>icone/api_banner.png</file>
+        <file>icone/delete.png</file>
+        <file>icone/cerca.png</file>
+        <file>icone/inserisci.png</file>
+    </qresource>
+</RCC>

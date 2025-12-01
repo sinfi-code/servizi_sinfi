@@ -1,0 +1,43 @@
+# This file contains metadata for your plugin.
+# This file should be included when you package your plugin.# Mandatory items:
+
+[general]
+name=Servizi Sinfi
+qgisMinimumVersion=3.40.5
+qgisMaximumVersion=3.99.99
+description=Plugin per accedere ai servizi Sinfi da piattaforma QGIS
+version=1.0.0
+author=Infratel Italia
+email=info@sinfi.it
+requiredPackages=requests>=2.25.0, PyJWT==2.8.0
+
+about=  Questo plugin permette di utilizzare alcuni dei servizi Sinfi accedendo tramite credenziali Sinfi o PDND(release futura).
+        Per poter utilizzare correttamente questo plugin sono necessari alcuni package esterni, come requests(requests>=2.25.0) e jwt(PyJWT==2.8.0).
+        Alla prima installazione il plugin dovrebbe installare automaticamente le librerie indicate (potrebbe essere necessario chiudere e riaprire QGIS).
+        In caso sia necessaria un'installazione manuale si può seguire questa guida (per Windows): <a href="https://landscapearchaeology.org/2018/installing-python-packages-in-qgis-3-for-windows/">installing-python-packages-in-qgis-3-for-windows</a>
+        
+tracker=https://github.com/sinfi-code/servizi_sinfi/issues
+repository=https://github.com/sinfi-code/servizi_sinfi
+# End of mandatory metadata
+
+# Recommended items:
+
+hasProcessingProvider=no
+# Uncomment the following line and add your changelog:
+changelog=1.0.0 Prima Release
+
+# Tags are comma separated with spaces allowed
+tags=python
+
+homepage=https://github.com/sinfi-code/servizi_sinfi
+category=Plugins
+icon=icone/logo_sinfi.png
+# experimental flag
+experimental=False
+
+# deprecated flag (applies to the whole plugin, not just a single version)
+deprecated=False
+
+# If the plugin can run on QGIS Server.
+server=False
+
